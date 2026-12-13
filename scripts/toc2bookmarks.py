@@ -38,9 +38,11 @@ EXERCISES_RE = re.compile(r"^Упражнения\s+к\s+гл\.", re.IGNORECASE)
 SUBITEM_RE = re.compile(r"^\d+\.\s")
 # Stems, not full words: a Russian TOC prints these inflected ("Предисловия",
 # "Приложения"), so \b-anchored full words silently drop real entries.
+# "Из предисловия к ..." and "Литература к главе ..." are separate TOC entry
+# kinds that some editions (Лаврентьев—Шабат) list with their own page.
 FRONT_RE = re.compile(
-    r"^(Предислови|Введени|(Предметный|Именной|Алфавитный)\s+Указател|"
-    r"Указател|Приложени|Послеслови)", re.IGNORECASE)
+    r"^(Предислови|Из\s+предислови|Введени|(Предметный|Именной|Алфавитный)\s+Указател|"
+    r"Указател|Приложени|Послеслови|Литература)", re.IGNORECASE)
 TOC_HEAD_RE = re.compile(r"^\d*\s*ОГЛАВЛENSION?\s*\d*$|^ОГЛАВЛЕНИЕ\s*\d*$|^\d+\s*ОГЛАВЛЕНИЕ$",
                          re.IGNORECASE)
 LEADER_PAGE_RE = re.compile(r"[.\s·]{3,}(\d{1,4})\s*$")
@@ -120,6 +122,11 @@ def logical_entries(text: str):
     buf = None
     for raw in text.splitlines():
         line = raw.strip()
+        if line.startswith("=== ") or line.startswith("!!! "):
+            # Block separators emitted by vl_describe.py; feeding its output
+            # directly must not glue a filename onto a title.
+            buf = None
+            continue
         if not line or TOC_HEAD_RE.match(line) or line.upper().startswith("ОГЛАВЛЕНИЕ"):
             continue
         starts = bool(CHAPTER_RE.match(line) or SECTION_RE.match(line)
@@ -153,10 +160,19 @@ def build(text: str, offset: int):
         if m:
             if pending_chapter and pending_page is not None:
                 yield 1, pending_chapter, pending_page
-            rest = title[m.end():].strip()
+            # "Глава I. Основные понятия": the separator dot is already in the
+            # printed line, so strip it or the label reads "Глава I. . Основные".
+            rest = title[m.end():].lstrip().lstrip(".:—-").strip()
             pending_chapter = "Глава %s. %s" % (
                 m.group(1).upper(), sentence_case(rest)) if rest else "Глава %s" % m.group(1).upper()
-            pending_page = None
+            # Editions differ: Привалов prints "ГЛАВА III" with no page (the
+            # chapter takes the page of its first §), Лаврентьев—Шабат print
+            # "Глава I. Основные понятия . . . 9" with the page on the same
+            # line. Use the printed page when it is there.
+            pending_page = int(page) + offset if page else None
+            if pending_page is not None:
+                yield 1, pending_chapter, pending_page
+                pending_chapter, pending_page = None, None
             continue
         if page is None:
             continue            # wrapped sub-item text, stray fragment
@@ -172,7 +188,9 @@ def build(text: str, offset: int):
         elif SECTION_RE.match(title):
             yield 2, title, page_num
         elif FRONT_RE.match(title):
-            yield 1, front_label(title), page_num
+            # "Литература к главе N" lives inside a chapter, unlike a preface.
+            level = 2 if re.match(r"^Литература", title, re.IGNORECASE) else 1
+            yield level, front_label(title), page_num
     if pending_chapter and pending_page is not None:
         yield 1, pending_chapter, pending_page
 
