@@ -1,0 +1,18 @@
+# Нормализация переводов строк.
+# На этой машине core.autocrlf=true задан системно, поэтому без этого файла
+# git молча конвертирует LF <-> CRLF при checkout/add (предупреждение
+# "LF will be replaced by CRLF the next time Git touches it").
+#
+# <book>-info.txt читается pdftk (update_info_utf8) и генерируется скриптами с
+# newline="\n"; скрипты правятся в редакторе. Держим LF и в индексе, и в рабочем
+# дереве, чтобы diff'ы и байтовое содержимое info-файлов были стабильны.
+* text=auto eol=lf
+
+# Растровые и бинарные форматы не нормализуем.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.tiff binary
+*.zip binary
