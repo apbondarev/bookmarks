@@ -32,8 +32,12 @@ import sys
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
-CHAPTER_RE = re.compile(r"^Г\s*Л\s*А\s*В\s*А\s+(?P<num>[IVXL]+)\b", re.IGNORECASE)
+CHAPTER_RE = re.compile(r"^Г\s*Л\s*А\s*В\s*А\s+(?P<num>[IVXL]+|\d+)\b", re.IGNORECASE)
 SECTION_RE = re.compile(r"^§\s*\d+")
+# У Кудрявцева пункты имеют собственную строку-адрес и свою страницу
+# ("30.1. Определение ряда ... 5"), поэтому идут отдельным уровнем 3; у
+# Привалова такие же номера были мелким шрифтом внутри абзаца без страницы.
+SUBSEC_RE = re.compile(r"^\d+\.\d+\*?\.?\s")
 EXERCISES_RE = re.compile(r"^Упражнения\s+к\s+гл\.", re.IGNORECASE)
 SUBITEM_RE = re.compile(r"^\d+\.\s")
 # Stems, not full words: a Russian TOC prints these inflected ("Предисловия",
@@ -41,8 +45,8 @@ SUBITEM_RE = re.compile(r"^\d+\.\s")
 # "Из предисловия к ..." and "Литература к главе ..." are separate TOC entry
 # kinds that some editions (Лаврентьев—Шабат) list with their own page.
 FRONT_RE = re.compile(
-    r"^(Предислови|Из\s+предислови|Введени|(Предметный|Именной|Алфавитный)\s+Указател|"
-    r"Указател|Приложени|Послеслови|Литература)", re.IGNORECASE)
+    r"^(Предислови|Из\s+предислови|Введени|(Предметный|Предметно|Именной|Алфавитный)[-\s]"
+    r"|Указател|Приложени|Послеслови|Литература)", re.IGNORECASE)
 TOC_HEAD_RE = re.compile(r"^\d*\s*ОГЛАВЛENSION?\s*\d*$|^ОГЛАВЛЕНИЕ\s*\d*$|^\d+\s*ОГЛАВЛЕНИЕ$",
                          re.IGNORECASE)
 LEADER_PAGE_RE = re.compile(r"[.\s·]{3,}(\d{1,4})\s*$")
@@ -67,7 +71,8 @@ def split_page(line: str):
         return line[: m.start()].strip(" .·"), m.group(1)
     # Some lines carry the page number without leaders ("... ими 135").
     stripped = line.strip()
-    if SECTION_RE.match(stripped) or EXERCISES_RE.match(stripped) or FRONT_RE.match(stripped):
+    if (SECTION_RE.match(stripped) or EXERCISES_RE.match(stripped)
+            or SUBSEC_RE.match(stripped) or FRONT_RE.match(stripped)):
         m = TRAIL_PAGE_RE.search(stripped)
         if m:
             head = stripped[: m.start()].strip(" .·")
@@ -129,7 +134,10 @@ def logical_entries(text: str):
             continue
         if not line or TOC_HEAD_RE.match(line) or line.upper().startswith("ОГЛАВЛЕНИЕ"):
             continue
+        if re.fullmatch(r"\d{1,4}", line):
+            continue            # колонтитул-фолио самой страницы оглавления
         starts = bool(CHAPTER_RE.match(line) or SECTION_RE.match(line)
+                     or SUBSEC_RE.match(line)
                      or EXERCISES_RE.match(line) or SUBITEM_RE.match(line)
                      or FRONT_RE.match(line))
         if starts and buf is not None:
@@ -187,6 +195,8 @@ def build(text: str, offset: int):
             yield 2, title, page_num
         elif SECTION_RE.match(title):
             yield 2, title, page_num
+        elif SUBSEC_RE.match(title):
+            yield 3, title, page_num
         elif FRONT_RE.match(title):
             # "Литература к главе N" lives inside a chapter, unlike a preface.
             level = 2 if re.match(r"^Литература", title, re.IGNORECASE) else 1

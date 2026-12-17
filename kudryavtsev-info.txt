@@ -1,0 +1,4389 @@
+InfoBegin
+InfoKey: Creator
+InfoValue: PSCRIPT.DRV Version 4.0
+InfoBegin
+InfoKey: Title
+InfoValue: Glava3o9.fm
+InfoBegin
+InfoKey: Producer
+InfoValue: Acrobat Distiller 3.01 for Windows
+InfoBegin
+InfoKey: ModDate
+InfoValue: D:20070324192247+03'00'
+InfoBegin
+InfoKey: CreationDate
+InfoValue: D:20070324191924+03'00'
+PdfID0: d04b08d37c8de5408e6b483f718cb07f
+PdfID1: 411a71f7b90ccd49bdce3f0c9ee578a5
+NumberOfPages: 719
+BookmarkBegin
+BookmarkTitle: Оглавление
+BookmarkLevel: 1
+BookmarkPageNumber: 714
+BookmarkBegin
+BookmarkTitle: Предисловие
+BookmarkLevel: 1
+BookmarkPageNumber: 2
+BookmarkBegin
+BookmarkTitle: Глава 3. Ряды
+BookmarkLevel: 1
+BookmarkPageNumber: 4
+BookmarkBegin
+BookmarkTitle: § 30. Числовые ряды
+BookmarkLevel: 2
+BookmarkPageNumber: 4
+BookmarkBegin
+BookmarkTitle: 30.1. Определение ряда и его сходимость
+BookmarkLevel: 3
+BookmarkPageNumber: 4
+BookmarkBegin
+BookmarkTitle: 30.2. Свойства сходящихся рядов
+BookmarkLevel: 3
+BookmarkPageNumber: 8
+BookmarkBegin
+BookmarkTitle: 30.3. Критерий Коши сходимости ряда
+BookmarkLevel: 3
+BookmarkPageNumber: 10
+BookmarkBegin
+BookmarkTitle: 30.4. Ряды с неотрицательными членами
+BookmarkLevel: 3
+BookmarkPageNumber: 12
+BookmarkBegin
+BookmarkTitle: 30.5. Признак сравнения для рядов с неотрицательными членами. Метод выделения главной части члена ряда
+BookmarkLevel: 3
+BookmarkPageNumber: 15
+BookmarkBegin
+BookmarkTitle: 30.6. Признаки Даламбера и Коши для рядов с неотрицательными членами
+BookmarkLevel: 3
+BookmarkPageNumber: 19
+BookmarkBegin
+BookmarkTitle: 30.7. Интегральный признак сходимости рядов с неотрицательными членами
+BookmarkLevel: 3
+BookmarkPageNumber: 22
+BookmarkBegin
+BookmarkTitle: 30.8*. Неравенства Гёльдера и Минковского для конечных и бесконечных сумм
+BookmarkLevel: 3
+BookmarkPageNumber: 24
+BookmarkBegin
+BookmarkTitle: 30.9. Знакопеременные ряды
+BookmarkLevel: 3
+BookmarkPageNumber: 26
+BookmarkBegin
+BookmarkTitle: 30.10. Абсолютно сходящиеся ряды. Применение абсолютно сходящихся рядов к исследованию сходимости произвольных рядов
+BookmarkLevel: 3
+BookmarkPageNumber: 29
+BookmarkBegin
+BookmarkTitle: 30.11. Признаки Даламбера и Коши для произвольных числовых рядов
+BookmarkLevel: 3
+BookmarkPageNumber: 37
+BookmarkBegin
+BookmarkTitle: 30.12. Сходящиеся ряды, не сходящиеся абсолютно. Теорема Римана
+BookmarkLevel: 3
+BookmarkPageNumber: 38
+BookmarkBegin
+BookmarkTitle: 30.13. Преобразование Абеля. Признаки сходимости Дирихле и Абеля
+BookmarkLevel: 3
+BookmarkPageNumber: 42
+BookmarkBegin
+BookmarkTitle: 30.14*. Асимптотическое поведение остатков сходящихся рядов и частичных сумм расходящихся рядов
+BookmarkLevel: 3
+BookmarkPageNumber: 47
+BookmarkBegin
+BookmarkTitle: 30.15. О суммируемости рядов методом средних арифметических
+BookmarkLevel: 3
+BookmarkPageNumber: 51
+BookmarkBegin
+BookmarkTitle: § 31. Бесконечные произведения
+BookmarkLevel: 2
+BookmarkPageNumber: 52
+BookmarkBegin
+BookmarkTitle: 31.1. Основные определения. Простейшие свойства бесконечных произведений
+BookmarkLevel: 3
+BookmarkPageNumber: 52
+BookmarkBegin
+BookmarkTitle: 31.2. Критерий Коши сходимости бесконечных произведений
+BookmarkLevel: 3
+BookmarkPageNumber: 56
+BookmarkBegin
+BookmarkTitle: 31.3. Бесконечные произведения с действительными сомножителями
+BookmarkLevel: 3
+BookmarkPageNumber: 57
+BookmarkBegin
+BookmarkTitle: 31.4. Абсолютно сходящиеся бесконечные произведения
+BookmarkLevel: 3
+BookmarkPageNumber: 61
+BookmarkBegin
+BookmarkTitle: 31.5*. Дзета-функция Римана и простые числа
+BookmarkLevel: 3
+BookmarkPageNumber: 64
+BookmarkBegin
+BookmarkTitle: § 32. Функциональные последовательности и ряды
+BookmarkLevel: 2
+BookmarkPageNumber: 66
+BookmarkBegin
+BookmarkTitle: 32.1. Сходимость функциональных последовательностей и рядов
+BookmarkLevel: 3
+BookmarkPageNumber: 66
+BookmarkBegin
+BookmarkTitle: 32.2. Равномерная сходимость функциональных последовательностей
+BookmarkLevel: 3
+BookmarkPageNumber: 70
+BookmarkBegin
+BookmarkTitle: 32.3. Равномерно сходящиеся функциональные ряды
+BookmarkLevel: 3
+BookmarkPageNumber: 78
+BookmarkBegin
+BookmarkTitle: 32.4. Свойства равномерно сходящихся рядов и последовательностей
+BookmarkLevel: 3
+BookmarkPageNumber: 89
+BookmarkBegin
+BookmarkTitle: § 33. Степенные ряды
+BookmarkLevel: 2
+BookmarkPageNumber: 99
+BookmarkBegin
+BookmarkTitle: 33.1. Радиус сходимости и круг сходимости степенного ряда
+BookmarkLevel: 3
+BookmarkPageNumber: 99
+BookmarkBegin
+BookmarkTitle: 33.2*. Формула Коши—Адамара для радиуса сходимости степенного ряда
+BookmarkLevel: 3
+BookmarkPageNumber: 107
+BookmarkBegin
+BookmarkTitle: 33.3. Аналитические функции
+BookmarkLevel: 3
+BookmarkPageNumber: 109
+BookmarkBegin
+BookmarkTitle: 33.4. Аналитические функции в действительной области
+BookmarkLevel: 3
+BookmarkPageNumber: 111
+BookmarkBegin
+BookmarkTitle: 33.5. Разложение функций в степенные ряды. Различные способы записи остаточного члена формулы Тейлора
+BookmarkLevel: 3
+BookmarkPageNumber: 115
+BookmarkBegin
+BookmarkTitle: 33.6. Разложение элементарных функций в ряд Тейлора
+BookmarkLevel: 3
+BookmarkPageNumber: 120
+BookmarkBegin
+BookmarkTitle: 33.7. Методы разложения функций в степенные ряды
+BookmarkLevel: 3
+BookmarkPageNumber: 130
+BookmarkBegin
+BookmarkTitle: 33.8. Формула Стирлинга
+BookmarkLevel: 3
+BookmarkPageNumber: 137
+BookmarkBegin
+BookmarkTitle: 33.9*. Формула и ряд Тейлора для векторных функций
+BookmarkLevel: 3
+BookmarkPageNumber: 140
+BookmarkBegin
+BookmarkTitle: 33.10*. Асимптотические степенные ряды
+BookmarkLevel: 3
+BookmarkPageNumber: 142
+BookmarkBegin
+BookmarkTitle: 33.11*. Свойства асимптотических степенных рядов
+BookmarkLevel: 3
+BookmarkPageNumber: 148
+BookmarkBegin
+BookmarkTitle: § 34*. Кратные ряды
+BookmarkLevel: 2
+BookmarkPageNumber: 152
+BookmarkBegin
+BookmarkTitle: 34.1. Кратные числовые ряды
+BookmarkLevel: 3
+BookmarkPageNumber: 152
+BookmarkBegin
+BookmarkTitle: 34.2. Кратные функциональные ряды
+BookmarkLevel: 3
+BookmarkPageNumber: 161
+BookmarkBegin
+BookmarkTitle: Глава 4. Дифференциальное исчисление функций многих переменных
+BookmarkLevel: 1
+BookmarkPageNumber: 164
+BookmarkBegin
+BookmarkTitle: § 35. Многомерные пространства
+BookmarkLevel: 2
+BookmarkPageNumber: 164
+BookmarkBegin
+BookmarkTitle: 35.1. Окрестности точек. Пределы последовательностей точек
+BookmarkLevel: 3
+BookmarkPageNumber: 164
+BookmarkBegin
+BookmarkTitle: 35.2. Различные типы множеств
+BookmarkLevel: 3
+BookmarkPageNumber: 177
+BookmarkBegin
+BookmarkTitle: 35.3. Компакты
+BookmarkLevel: 3
+BookmarkPageNumber: 192
+BookmarkBegin
+BookmarkTitle: 35.4. Многомерные векторные пространства
+BookmarkLevel: 3
+BookmarkPageNumber: 202
+BookmarkBegin
+BookmarkTitle: § 36. Предел и непрерывность функций многих переменных и отображений
+BookmarkLevel: 2
+BookmarkPageNumber: 209
+BookmarkBegin
+BookmarkTitle: 36.1. Функции многих переменных
+BookmarkLevel: 3
+BookmarkPageNumber: 209
+BookmarkBegin
+BookmarkTitle: 36.2. Отображения. Предел отображений
+BookmarkLevel: 3
+BookmarkPageNumber: 211
+BookmarkBegin
+BookmarkTitle: 36.3. Непрерывность отображений в точке
+BookmarkLevel: 3
+BookmarkPageNumber: 217
+BookmarkBegin
+BookmarkTitle: 36.4. Свойства пределов отображений
+BookmarkLevel: 3
+BookmarkPageNumber: 219
+BookmarkBegin
+BookmarkTitle: 36.5. Повторные пределы
+BookmarkLevel: 3
+BookmarkPageNumber: 220
+BookmarkBegin
+BookmarkTitle: 36.6. Предел и непрерывность композиции отображений
+BookmarkLevel: 3
+BookmarkPageNumber: 222
+BookmarkBegin
+BookmarkTitle: 36.7. Непрерывные отображения компактов
+BookmarkLevel: 3
+BookmarkPageNumber: 225
+BookmarkBegin
+BookmarkTitle: 36.8. Равномерная непрерывность
+BookmarkLevel: 3
+BookmarkPageNumber: 228
+BookmarkBegin
+BookmarkTitle: 36.9. Непрерывные отображения линейно-связных множеств
+BookmarkLevel: 3
+BookmarkPageNumber: 232
+BookmarkBegin
+BookmarkTitle: 36.10. Свойства непрерывных отображений
+BookmarkLevel: 3
+BookmarkPageNumber: 234
+BookmarkBegin
+BookmarkTitle: § 37. Частные производные. Дифференцируемость функций многих переменных
+BookmarkLevel: 2
+BookmarkPageNumber: 239
+BookmarkBegin
+BookmarkTitle: 37.1. Частные производные и частные дифференциалы
+BookmarkLevel: 3
+BookmarkPageNumber: 239
+BookmarkBegin
+BookmarkTitle: 37.2. Дифференцируемость функций в точке
+BookmarkLevel: 3
+BookmarkPageNumber: 243
+BookmarkBegin
+BookmarkTitle: 37.3. Дифференцирование сложной функции
+BookmarkLevel: 3
+BookmarkPageNumber: 252
+BookmarkBegin
+BookmarkTitle: 37.4. Инвариантность формы первого дифференциала относительно выбора переменных. Правила вычисления дифференциалов
+BookmarkLevel: 3
+BookmarkPageNumber: 255
+BookmarkBegin
+BookmarkTitle: 37.5. Геометрический смысл частных производных и полного дифференциала
+BookmarkLevel: 3
+BookmarkPageNumber: 261
+BookmarkBegin
+BookmarkTitle: 37.6. Градиент функции
+BookmarkLevel: 3
+BookmarkPageNumber: 264
+BookmarkBegin
+BookmarkTitle: 37.7. Производная по направлению
+BookmarkLevel: 3
+BookmarkPageNumber: 264
+BookmarkBegin
+BookmarkTitle: 37.8. Пример исследования функций двух переменных
+BookmarkLevel: 3
+BookmarkPageNumber: 270
+BookmarkBegin
+BookmarkTitle: § 38. Частные производные и дифференциалы высших порядков
+BookmarkLevel: 2
+BookmarkPageNumber: 272
+BookmarkBegin
+BookmarkTitle: 38.1. Частные производные высших порядков
+BookmarkLevel: 3
+BookmarkPageNumber: 272
+BookmarkBegin
+BookmarkTitle: 38.2. Дифференциалы высших порядков
+BookmarkLevel: 3
+BookmarkPageNumber: 276
+BookmarkBegin
+BookmarkTitle: § 39. Формула Тейлора и ряд Тейлора для функций многих переменных
+BookmarkLevel: 2
+BookmarkPageNumber: 280
+BookmarkBegin
+BookmarkTitle: 39.1. Формула Тейлора для функций многих переменных
+BookmarkLevel: 3
+BookmarkPageNumber: 280
+BookmarkBegin
+BookmarkTitle: 39.2. Формула конечных приращений для функций многих переменных
+BookmarkLevel: 3
+BookmarkPageNumber: 290
+BookmarkBegin
+BookmarkTitle: 39.3. Оценка остаточного члена формулы Тейлора во всей области определения функции
+BookmarkLevel: 3
+BookmarkPageNumber: 291
+BookmarkBegin
+BookmarkTitle: 39.4. Равномерная сходимость по параметру семейства функций
+BookmarkLevel: 3
+BookmarkPageNumber: 294
+BookmarkBegin
+BookmarkTitle: 39.5. Замечания о рядах Тейлора для функций многих переменных
+BookmarkLevel: 3
+BookmarkPageNumber: 297
+BookmarkBegin
+BookmarkTitle: § 40. Экстремумы функций многих переменных
+BookmarkLevel: 2
+BookmarkPageNumber: 298
+BookmarkBegin
+BookmarkTitle: 40.1. Необходимые условия экстремума
+BookmarkLevel: 3
+BookmarkPageNumber: 298
+BookmarkBegin
+BookmarkTitle: 40.2. Достаточные условия строгого экстремума
+BookmarkLevel: 3
+BookmarkPageNumber: 301
+BookmarkBegin
+BookmarkTitle: 40.3. Замечания об экстремумах на множествах
+BookmarkLevel: 3
+BookmarkPageNumber: 307
+BookmarkBegin
+BookmarkTitle: § 41. Неявные функции. Отображения
+BookmarkLevel: 2
+BookmarkPageNumber: 308
+BookmarkBegin
+BookmarkTitle: 41.1. Неявные функции, определяемые одним уравнением
+BookmarkLevel: 3
+BookmarkPageNumber: 308
+BookmarkBegin
+BookmarkTitle: 41.2. Произведения множеств
+BookmarkLevel: 3
+BookmarkPageNumber: 315
+BookmarkBegin
+BookmarkTitle: 41.3. Неявные функции, определяемые системой уравнений
+BookmarkLevel: 3
+BookmarkPageNumber: 316
+BookmarkBegin
+BookmarkTitle: 41.4. Векторные отображения
+BookmarkLevel: 3
+BookmarkPageNumber: 327
+BookmarkBegin
+BookmarkTitle: 41.5. Линейные отображения
+BookmarkLevel: 3
+BookmarkPageNumber: 328
+BookmarkBegin
+BookmarkTitle: 41.6. Дифференцируемые отображения
+BookmarkLevel: 3
+BookmarkPageNumber: 334
+BookmarkBegin
+BookmarkTitle: 41.7. Отображения с неравным нулю якобианом. Принцип сохранения области
+BookmarkLevel: 3
+BookmarkPageNumber: 343
+BookmarkBegin
+BookmarkTitle: 41.8. Неявные функции, определяемые уравнением, в котором нарушаются условия единственности. Особые точки плоских кривых
+BookmarkLevel: 3
+BookmarkPageNumber: 348
+BookmarkBegin
+BookmarkTitle: 41.9. Замена переменных
+BookmarkLevel: 3
+BookmarkPageNumber: 359
+BookmarkBegin
+BookmarkTitle: § 42. Зависимость функций
+BookmarkLevel: 2
+BookmarkPageNumber: 362
+BookmarkBegin
+BookmarkTitle: 42.1. Понятие зависимости функций. Необходимое условие зависимости функций
+BookmarkLevel: 3
+BookmarkPageNumber: 362
+BookmarkBegin
+BookmarkTitle: 42.2. Достаточные условия зависимости функций
+BookmarkLevel: 3
+BookmarkPageNumber: 364
+BookmarkBegin
+BookmarkTitle: § 43. Условный экстремум
+BookmarkLevel: 2
+BookmarkPageNumber: 370
+BookmarkBegin
+BookmarkTitle: 43.1. Понятие условного экстремума
+BookmarkLevel: 3
+BookmarkPageNumber: 370
+BookmarkBegin
+BookmarkTitle: 43.2. Метод множителей Лагранжа для нахождения точек условного экстремума
+BookmarkLevel: 3
+BookmarkPageNumber: 375
+BookmarkBegin
+BookmarkTitle: 43.3*. Геометрическая интерпретация метода Лагранжа
+BookmarkLevel: 3
+BookmarkPageNumber: 378
+BookmarkBegin
+BookmarkTitle: 43.4*. Стационарные точки функции Лагранжа
+BookmarkLevel: 3
+BookmarkPageNumber: 380
+BookmarkBegin
+BookmarkTitle: 43.5*. Достаточные условия для точек условного экстремума
+BookmarkLevel: 3
+BookmarkPageNumber: 387
+BookmarkBegin
+BookmarkTitle: Глава 5. Интегральное исчисление функций многих переменных
+BookmarkLevel: 1
+BookmarkPageNumber: 392
+BookmarkBegin
+BookmarkTitle: § 44. Кратные интегралы
+BookmarkLevel: 2
+BookmarkPageNumber: 392
+BookmarkBegin
+BookmarkTitle: 44.1. Понятие объема в n-мерном пространстве (мера Жордана). Измеримые множества
+BookmarkLevel: 3
+BookmarkPageNumber: 392
+BookmarkBegin
+BookmarkTitle: 44.2. Множества меры нуль
+BookmarkLevel: 3
+BookmarkPageNumber: 413
+BookmarkBegin
+BookmarkTitle: 44.3. Определение кратного интеграла
+BookmarkLevel: 3
+BookmarkPageNumber: 416
+BookmarkBegin
+BookmarkTitle: 44.4. Существование интеграла
+BookmarkLevel: 3
+BookmarkPageNumber: 423
+BookmarkBegin
+BookmarkTitle: 44.5*. Об интегрируемости разрывных функций
+BookmarkLevel: 3
+BookmarkPageNumber: 430
+BookmarkBegin
+BookmarkTitle: 44.6. Свойства кратного интеграла
+BookmarkLevel: 3
+BookmarkPageNumber: 433
+BookmarkBegin
+BookmarkTitle: 44.7*. Критерии интегрируемости функций Римана и Дарбу и их следствия
+BookmarkLevel: 3
+BookmarkPageNumber: 441
+BookmarkBegin
+BookmarkTitle: § 45. Сведение кратного интеграла к повторному
+BookmarkLevel: 2
+BookmarkPageNumber: 450
+BookmarkBegin
+BookmarkTitle: 45.1. Сведение двойного интеграла к повторному
+BookmarkLevel: 3
+BookmarkPageNumber: 450
+BookmarkBegin
+BookmarkTitle: 45.2. Обобщение на n-мерный случай
+BookmarkLevel: 3
+BookmarkPageNumber: 458
+BookmarkBegin
+BookmarkTitle: 45.3*. Обобщенное интегральное неравенство Минковского
+BookmarkLevel: 3
+BookmarkPageNumber: 461
+BookmarkBegin
+BookmarkTitle: 45.4. Объем n-мерного шара
+BookmarkLevel: 3
+BookmarkPageNumber: 463
+BookmarkBegin
+BookmarkTitle: 45.5. Независимость меры от выбора системы координат
+BookmarkLevel: 3
+BookmarkPageNumber: 464
+BookmarkBegin
+BookmarkTitle: 45.6*. Формулы Ньютона—Лейбница и Тейлора
+BookmarkLevel: 3
+BookmarkPageNumber: 465
+BookmarkBegin
+BookmarkTitle: § 46. Замена переменных в кратных интегралах
+BookmarkLevel: 2
+BookmarkPageNumber: 468
+BookmarkBegin
+BookmarkTitle: 46.1. Линейные отображения измеримых множеств
+BookmarkLevel: 3
+BookmarkPageNumber: 468
+BookmarkBegin
+BookmarkTitle: 46.2. Метрические свойства дифференцируемых отображений
+BookmarkLevel: 3
+BookmarkPageNumber: 471
+BookmarkBegin
+BookmarkTitle: 46.3. Формула замены переменных в кратном интеграле
+BookmarkLevel: 3
+BookmarkPageNumber: 481
+BookmarkBegin
+BookmarkTitle: 46.4. Геометрический смысл абсолютной величины якобиана отображения
+BookmarkLevel: 3
+BookmarkPageNumber: 489
+BookmarkBegin
+BookmarkTitle: 46.5. Криволинейные координаты
+BookmarkLevel: 3
+BookmarkPageNumber: 490
+BookmarkBegin
+BookmarkTitle: § 47. Криволинейные интегралы
+BookmarkLevel: 2
+BookmarkPageNumber: 493
+BookmarkBegin
+BookmarkTitle: 47.1. Криволинейные интегралы первого рода
+BookmarkLevel: 3
+BookmarkPageNumber: 493
+BookmarkBegin
+BookmarkTitle: 47.2. Криволинейные интегралы второго рода
+BookmarkLevel: 3
+BookmarkPageNumber: 497
+BookmarkBegin
+BookmarkTitle: 47.3. Расширение класса допустимых преобразований параметра кривой
+BookmarkLevel: 3
+BookmarkPageNumber: 501
+BookmarkBegin
+BookmarkTitle: 47.4. Криволинейные интегралы по кусочно-гладким кривым
+BookmarkLevel: 3
+BookmarkPageNumber: 503
+BookmarkBegin
+BookmarkTitle: 47.5. Интеграл Стилтьеса
+BookmarkLevel: 3
+BookmarkPageNumber: 504
+BookmarkBegin
+BookmarkTitle: 47.6*. Существование интеграла Стилтьеса
+BookmarkLevel: 3
+BookmarkPageNumber: 506
+BookmarkBegin
+BookmarkTitle: 47.7. Обобщение понятия криволинейного интеграла второго рода
+BookmarkLevel: 3
+BookmarkPageNumber: 513
+BookmarkBegin
+BookmarkTitle: 47.8. Формула Грина
+BookmarkLevel: 3
+BookmarkPageNumber: 518
+BookmarkBegin
+BookmarkTitle: 47.9. Вычисление площадей с помощью криволинейных интегралов
+BookmarkLevel: 3
+BookmarkPageNumber: 524
+BookmarkBegin
+BookmarkTitle: 47.10. Геометрический смысл знака якобиана отображения плоской области
+BookmarkLevel: 3
+BookmarkPageNumber: 524
+BookmarkBegin
+BookmarkTitle: 47.11. Условия независимости криволинейного интеграла от пути интегрирования
+BookmarkLevel: 3
+BookmarkPageNumber: 528
+BookmarkBegin
+BookmarkTitle: § 48. Несобственные кратные интегралы
+BookmarkLevel: 2
+BookmarkPageNumber: 538
+BookmarkBegin
+BookmarkTitle: 48.1. Основные определения
+BookmarkLevel: 3
+BookmarkPageNumber: 538
+BookmarkBegin
+BookmarkTitle: 48.2. Несобственные интегралы от неотрицательных функций
+BookmarkLevel: 3
+BookmarkPageNumber: 541
+BookmarkBegin
+BookmarkTitle: 48.3. Несобственные интегралы от функций, меняющих знак
+BookmarkLevel: 3
+BookmarkPageNumber: 545
+BookmarkBegin
+BookmarkTitle: § 49. Некоторые геометрические и физические приложения кратных интегралов
+BookmarkLevel: 2
+BookmarkPageNumber: 549
+BookmarkBegin
+BookmarkTitle: 49.1. Вычисление площадей и объемов
+BookmarkLevel: 3
+BookmarkPageNumber: 549
+BookmarkBegin
+BookmarkTitle: 49.2. Физические приложения кратных интегралов
+BookmarkLevel: 3
+BookmarkPageNumber: 550
+BookmarkBegin
+BookmarkTitle: § 50. Элементы теории поверхностей
+BookmarkLevel: 2
+BookmarkPageNumber: 552
+BookmarkBegin
+BookmarkTitle: 50.1. Векторные функции нескольких переменных
+BookmarkLevel: 3
+BookmarkPageNumber: 552
+BookmarkBegin
+BookmarkTitle: 50.2. Элементарные поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 554
+BookmarkBegin
+BookmarkTitle: 50.3. Эквивалентные элементарные поверхности. Параметрически заданные поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 556
+BookmarkBegin
+BookmarkTitle: 50.4. Поверхности, заданные неявно
+BookmarkLevel: 3
+BookmarkPageNumber: 566
+BookmarkBegin
+BookmarkTitle: 50.5. Касательная плоскость и нормаль к поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 566
+BookmarkBegin
+BookmarkTitle: 50.6. Явные представления поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 573
+BookmarkBegin
+BookmarkTitle: 50.7. Первая квадратичная форма поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 577
+BookmarkBegin
+BookmarkTitle: 50.8. Кривые на поверхности, вычисление их длин и углов между ними
+BookmarkLevel: 3
+BookmarkPageNumber: 579
+BookmarkBegin
+BookmarkTitle: 50.9. Площадь поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 580
+BookmarkBegin
+BookmarkTitle: 50.10. Ориентация гладкой поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 583
+BookmarkBegin
+BookmarkTitle: 50.11. Склеивание поверхностей
+BookmarkLevel: 3
+BookmarkPageNumber: 587
+BookmarkBegin
+BookmarkTitle: 50.12. Ориентируемые и неориентируемые поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 591
+BookmarkBegin
+BookmarkTitle: 50.13. Другой подход к понятию ориентации поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 592
+BookmarkBegin
+BookmarkTitle: 50.14. Кривизна кривых, лежащих на поверхности. Вторая квадратичная форма поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 597
+BookmarkBegin
+BookmarkTitle: 50.15. Свойства второй квадратичной формы поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 600
+BookmarkBegin
+BookmarkTitle: 50.16. Плоские сечения поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 601
+BookmarkBegin
+BookmarkTitle: 50.17. Нормальные сечения поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 604
+BookmarkBegin
+BookmarkTitle: 50.18. Главные кривизны. Формула Эйлера
+BookmarkLevel: 3
+BookmarkPageNumber: 606
+BookmarkBegin
+BookmarkTitle: 50.19. Вычисление главных кривизн
+BookmarkLevel: 3
+BookmarkPageNumber: 610
+BookmarkBegin
+BookmarkTitle: 50.20. Классификация точек поверхности
+BookmarkLevel: 3
+BookmarkPageNumber: 612
+BookmarkBegin
+BookmarkTitle: § 51. Поверхностные интегралы
+BookmarkLevel: 2
+BookmarkPageNumber: 616
+BookmarkBegin
+BookmarkTitle: 51.1. Определение и свойства поверхностных интегралов
+BookmarkLevel: 3
+BookmarkPageNumber: 616
+BookmarkBegin
+BookmarkTitle: 51.2. Формула для представления поверхностного интеграла второго рода в виде двойного интеграла
+BookmarkLevel: 3
+BookmarkPageNumber: 620
+BookmarkBegin
+BookmarkTitle: 51.3. Поверхностные интегралы как пределы интегральных сумм
+BookmarkLevel: 3
+BookmarkPageNumber: 622
+BookmarkBegin
+BookmarkTitle: 51.4. Поверхностные интегралы по кусочно-гладким поверхностям
+BookmarkLevel: 3
+BookmarkPageNumber: 625
+BookmarkBegin
+BookmarkTitle: 51.5. Обобщение понятия поверхностного интеграла второго рода
+BookmarkLevel: 3
+BookmarkPageNumber: 625
+BookmarkBegin
+BookmarkTitle: § 52. Скалярные и векторные поля
+BookmarkLevel: 2
+BookmarkPageNumber: 630
+BookmarkBegin
+BookmarkTitle: 52.1. Определения
+BookmarkLevel: 3
+BookmarkPageNumber: 630
+BookmarkBegin
+BookmarkTitle: 52.2. Об инвариантности понятий градиента, дивергенции и вихря
+BookmarkLevel: 3
+BookmarkPageNumber: 636
+BookmarkBegin
+BookmarkTitle: 52.3. Формула Гаусса—Остроградского. Геометрическое определение дивергенции
+BookmarkLevel: 3
+BookmarkPageNumber: 639
+BookmarkBegin
+BookmarkTitle: 52.4. Формула Стокса. Геометрическое определение вихря
+BookmarkLevel: 3
+BookmarkPageNumber: 646
+BookmarkBegin
+BookmarkTitle: 52.5. Соленоидальные векторные поля
+BookmarkLevel: 3
+BookmarkPageNumber: 652
+BookmarkBegin
+BookmarkTitle: 52.6. Потенциальные векторные поля
+BookmarkLevel: 3
+BookmarkPageNumber: 654
+BookmarkBegin
+BookmarkTitle: § 53. Собственные интегралы, зависящие от параметра
+BookmarkLevel: 2
+BookmarkPageNumber: 662
+BookmarkBegin
+BookmarkTitle: 53.1. Определение интегралов, зависящих от параметра; их непрерывность и интегрируемость по параметру
+BookmarkLevel: 3
+BookmarkPageNumber: 662
+BookmarkBegin
+BookmarkTitle: 53.2. Дифференцирование интегралов, зависящих от параметра
+BookmarkLevel: 3
+BookmarkPageNumber: 664
+BookmarkBegin
+BookmarkTitle: § 54. Несобственные интегралы, зависящие от параметра
+BookmarkLevel: 2
+BookmarkPageNumber: 667
+BookmarkBegin
+BookmarkTitle: 54.1. Основные определения. Равномерная сходимость интегралов, зависящих от параметра
+BookmarkLevel: 3
+BookmarkPageNumber: 667
+BookmarkBegin
+BookmarkTitle: 54.2*. Признак равномерной сходимости интегралов
+BookmarkLevel: 3
+BookmarkPageNumber: 673
+BookmarkBegin
+BookmarkTitle: 54.3. Свойства несобственных интегралов, зависящих от параметра
+BookmarkLevel: 3
+BookmarkPageNumber: 675
+BookmarkBegin
+BookmarkTitle: 54.4. Применение теории интегралов, зависящих от параметра, к вычислению определенных интегралов
+BookmarkLevel: 3
+BookmarkPageNumber: 681
+BookmarkBegin
+BookmarkTitle: 54.5. Эйлеровы интегралы
+BookmarkLevel: 3
+BookmarkPageNumber: 685
+BookmarkBegin
+BookmarkTitle: 54.6. Комплекснозначные функции действительного аргумента
+BookmarkLevel: 3
+BookmarkPageNumber: 690
+BookmarkBegin
+BookmarkTitle: 54.7*. Асимптотическое поведение гамма-функции
+BookmarkLevel: 3
+BookmarkPageNumber: 693
+BookmarkBegin
+BookmarkTitle: 54.8*. Асимптотические ряды
+BookmarkLevel: 3
+BookmarkPageNumber: 697
+BookmarkBegin
+BookmarkTitle: 54.9*. Асимптотическое разложение неполной гамма-функции
+BookmarkLevel: 3
+BookmarkPageNumber: 701
+BookmarkBegin
+BookmarkTitle: 54.10. Замечания о кратных интегралах, зависящих от параметра
+BookmarkLevel: 3
+BookmarkPageNumber: 703
+BookmarkBegin
+BookmarkTitle: Предметно-именной указатель
+BookmarkLevel: 1
+BookmarkPageNumber: 705
+BookmarkBegin
+BookmarkTitle: Указатель основных обозначений
+BookmarkLevel: 1
+BookmarkPageNumber: 712
+PageMediaBegin
+PageMediaNumber: 1
+PageMediaRotation: 0
+PageMediaRect: 0 0 408.72 620.16
+PageMediaDimensions: 408.72 620.16
+PageMediaBegin
+PageMediaNumber: 2
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 3
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 4
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 5
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 6
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 7
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 8
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 9
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 10
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 11
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 12
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 13
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 14
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 15
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 16
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 17
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 18
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 19
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 20
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 21
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 22
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 23
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 24
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 25
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 26
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 27
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 28
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 29
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 30
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 31
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 32
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 33
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 34
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 35
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 36
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 37
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 38
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 39
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 40
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 41
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 42
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 43
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 44
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 45
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 46
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 47
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 48
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 49
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 50
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 51
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 52
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 53
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 54
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 55
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 56
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 57
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 58
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 59
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 60
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 61
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 62
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 63
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 64
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 65
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 66
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 67
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 68
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 69
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 70
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 71
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 72
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 73
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 74
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 75
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 76
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 77
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 78
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 79
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 80
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 81
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 82
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 83
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 84
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 85
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 86
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 87
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 88
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 89
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 90
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 91
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 92
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 93
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 94
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 95
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 96
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 97
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 98
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 99
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 100
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 101
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 102
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 103
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 104
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 105
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 106
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 107
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 108
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 109
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 110
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 111
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 112
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 113
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 114
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 115
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 116
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 117
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 118
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 119
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 120
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 121
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 122
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 123
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 124
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 125
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 126
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 127
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 128
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 129
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 130
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 131
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 132
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 133
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 134
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 135
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 136
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 137
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 138
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 139
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 140
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 141
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 142
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 143
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 144
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 145
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 146
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 147
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 148
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 149
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 150
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 151
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 152
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 153
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 154
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 155
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 156
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 157
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 158
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 159
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 160
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 161
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 162
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 163
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 164
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 165
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 166
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 167
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 168
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 169
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 170
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 171
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 172
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 173
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 174
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 175
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 176
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 177
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 178
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 179
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 180
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 181
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 182
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 183
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 184
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 185
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 186
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 187
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 188
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 189
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 190
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 191
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 192
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 193
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 194
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 195
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 196
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 197
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 198
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 199
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 200
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 201
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 202
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 203
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 204
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 205
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 206
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 207
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 208
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 209
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 210
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 211
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 212
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 213
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 214
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 215
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 216
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 217
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 218
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 219
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 220
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 221
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 222
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 223
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 224
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 225
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 226
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 227
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 228
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 229
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 230
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 231
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 232
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 233
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 234
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 235
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 236
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 237
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 238
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 239
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 240
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 241
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 242
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 243
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 244
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 245
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 246
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 247
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 248
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 249
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 250
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 251
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 252
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 253
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 254
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 255
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 256
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 257
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 258
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 259
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 260
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 261
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 262
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 263
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 264
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 265
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 266
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 267
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 268
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 269
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 270
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 271
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 272
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 273
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 274
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 275
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 276
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 277
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 278
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 279
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 280
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 281
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 282
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 283
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 284
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 285
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 286
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 287
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 288
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 289
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 290
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 291
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 292
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 293
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 294
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 295
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 296
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 297
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 298
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 299
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 300
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 301
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 302
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 303
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 304
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 305
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 306
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 307
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 308
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 309
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 310
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 311
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 312
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 313
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 314
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 315
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 316
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 317
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 318
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 319
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 320
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 321
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 322
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 323
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 324
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 325
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 326
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 327
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 328
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 329
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 330
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 331
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 332
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 333
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 334
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 335
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 336
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 337
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 338
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 339
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 340
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 341
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 342
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 343
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 344
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 345
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 346
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 347
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 348
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 349
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 350
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 351
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 352
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 353
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 354
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 355
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 356
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 357
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 358
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 359
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 360
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 361
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 362
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 363
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 364
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 365
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 366
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 367
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 368
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 369
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 370
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 371
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 372
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 373
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 374
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 375
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 376
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 377
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 378
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 379
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 380
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 381
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 382
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 383
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 384
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 385
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 386
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 387
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 388
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 389
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 390
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 391
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 392
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 393
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 394
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 395
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 396
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 397
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 398
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 399
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 400
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 401
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 402
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 403
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 404
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 405
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 406
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 407
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 408
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 409
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 410
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 411
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 412
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 413
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 414
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 415
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 416
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 417
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 418
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 419
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 420
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 421
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 422
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 423
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 424
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 425
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 426
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 427
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 428
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 429
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 430
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 431
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 432
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 433
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 434
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 435
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 436
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 437
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 438
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 439
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 440
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 441
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 442
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 443
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 444
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 445
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 446
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 447
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 448
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 449
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 450
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 451
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 452
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 453
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 454
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 455
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 456
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 457
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 458
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 459
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 460
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 461
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 462
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 463
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 464
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 465
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 466
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 467
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 468
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 469
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 470
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 471
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 472
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 473
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 474
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 475
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 476
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 477
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 478
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 479
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 480
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 481
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 482
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 483
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 484
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 485
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 486
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 487
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 488
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 489
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 490
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 491
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 492
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 493
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 494
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 495
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 496
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 497
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 498
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 499
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 500
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 501
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 502
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 503
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 504
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 505
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 506
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 507
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 508
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 509
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 510
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 511
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 512
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 513
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 514
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 515
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 516
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 517
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 518
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 519
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 520
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 521
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 522
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 523
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 524
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 525
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 526
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 527
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 528
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 529
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 530
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 531
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 532
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 533
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 534
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 535
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 536
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 537
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 538
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 539
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 540
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 541
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 542
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 543
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 544
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 545
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 546
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 547
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 548
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 549
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 550
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 551
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 552
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 553
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 554
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 555
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 556
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 557
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 558
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 559
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 560
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 561
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 562
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 563
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 564
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 565
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 566
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 567
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 568
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 569
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 570
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 571
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 572
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 573
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 574
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 575
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 576
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 577
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 578
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 579
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 580
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 581
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 582
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 583
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 584
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 585
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 586
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 587
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 588
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 589
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 590
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 591
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 592
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 593
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 594
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 595
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 596
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 597
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 598
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 599
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 600
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 601
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 602
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 603
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 604
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 605
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 606
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 607
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 608
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 609
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 610
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 611
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 612
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 613
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 614
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 615
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 616
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 617
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 618
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 619
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 620
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 621
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 622
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 623
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 624
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 625
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 626
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 627
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 628
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 629
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 630
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 631
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 632
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 633
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 634
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 635
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 636
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 637
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 638
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 639
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 640
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 641
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 642
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 643
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 644
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 645
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 646
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 647
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 648
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 649
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 650
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 651
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 652
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 653
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 654
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 655
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 656
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 657
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 658
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 659
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 660
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 661
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 662
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 663
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 664
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 665
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 666
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 667
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 668
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 669
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 670
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 671
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 672
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 673
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 674
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 675
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 676
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 677
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 678
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 679
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 680
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 681
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 682
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 683
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 684
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 685
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 686
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 687
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 688
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 689
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 690
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 691
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 692
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 693
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 694
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 695
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 696
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 697
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 698
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 699
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 700
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 701
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 702
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 703
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 704
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 705
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 706
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 707
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 708
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 709
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 710
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 711
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 712
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 713
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 714
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 715
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 716
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 717
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 718
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
+PageMediaBegin
+PageMediaNumber: 719
+PageMediaRotation: 0
+PageMediaRect: 0 0 492 667
+PageMediaDimensions: 492 667
