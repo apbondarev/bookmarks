@@ -37,7 +37,7 @@ SECTION_RE = re.compile(r"^§\s*\d+")
 # У Кудрявцева пункты имеют собственную строку-адрес и свою страницу
 # ("30.1. Определение ряда ... 5"), поэтому идут отдельным уровнем 3; у
 # Привалова такие же номера были мелким шрифтом внутри абзаца без страницы.
-SUBSEC_RE = re.compile(r"^\d+\.\d+\*?\.?\s")
+SUBSEC_RE = re.compile(r"^\d+\.\d+\*?\s*[.:]")
 EXERCISES_RE = re.compile(r"^Упражнения\s+к\s+гл\.", re.IGNORECASE)
 SUBITEM_RE = re.compile(r"^\d+\.\s")
 # Stems, not full words: a Russian TOC prints these inflected ("Предисловия",
