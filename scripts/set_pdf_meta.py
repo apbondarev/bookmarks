@@ -1,6 +1,7 @@
-"""Set PDF document metadata in BOTH places where readers look for it.
+"""Set or check PDF document metadata in BOTH places where readers look for it.
 
 Usage:
+    python scripts/set_pdf_meta.py <pdf> --check
     python scripts/set_pdf_meta.py <in.pdf> <out.pdf> [--title=...] [--author=...]
                                    [--subject=...] [--keywords=...] [--creator=...]
 
@@ -8,6 +9,10 @@ Why this exists alongside pdftk: `pdftk update_info_utf8` rewrites only the
 document Info dictionary, and PyMuPDF's `set_metadata` does the same. If the PDF
 carries an XMP stream (/Metadata), its dc:title takes precedence and readers
 keep showing the old value. The XMP packet therefore has to be patched too.
+
+--check prints Info title, XMP dc:title and the file name, and exits 1 when they
+disagree or when a value looks like a typesetting source name rather than a book
+title. Never fix a title without showing this to the user and asking first.
 """
 import re
 import sys
@@ -40,6 +45,58 @@ def patch_xmp(xmp: str, opts: dict) -> str:
     return xmp
 
 
+SOURCE_NAME_RE = re.compile(r"\.(fm|dvi|tex|ltx|lyx|ps|doc|wpd|book|in)$", re.I)
+# Имена частей склейки у Кудрявцева: Glava3o9.fm, 2002890o8.fm, 2002900-1-3.pdf
+PART_NAME_RE = re.compile(r"^(glava\d+|2002\d+)", re.I)
+
+
+def diagnose(value: str):
+    """Return why a title value is not a book title, or None if it looks fine."""
+    v = (value or "").strip()
+    if not v:
+        return "пусто"
+    if SOURCE_NAME_RE.search(v):
+        return "имя исходника вёрстки"
+    if PART_NAME_RE.search(v):
+        return "имя части склейки"
+    if all(ord(c) < 128 for c in v) and not re.search(r"[А-Яа-я]", v) \
+            and not re.search(r"[A-Za-z]{5}", v):
+        return "служебная строка"
+    return None
+
+
+def do_check(pdf: str) -> int:
+    import os
+
+    doc = pymupdf.open(pdf)
+    info = (doc.metadata or {}).get("title") or ""
+    xmp = doc.get_xml_metadata() or ""
+    doc.close()
+    m = re.search(r"<dc:title>.*?<rdf:li[^>]*>(.*?)</rdf:li>", xmp, re.S)
+    xtitle = (m.group(1).strip() if m else "")
+    stem = os.path.splitext(os.path.basename(pdf))[0]
+
+    print("файл       : %s" % stem)
+    print("Info title : %s" % (info or "нет"))
+    print("XMP dc:title: %s" % (xtitle or ("нет блока XMP" if xmp else "нет XMP")))
+
+    problems = []
+    if xmp and info.strip() != xtitle.strip():
+        problems.append("Info и XMP расходятся")
+    for label, value in (("Info", info), ("XMP", xtitle)):
+        why = diagnose(value)
+        if why and not (label == "XMP" and not xmp):
+            problems.append("%s: %s (%r)" % (label, why, value[:40]))
+    if problems:
+        print("ПРОБЛЕМА:")
+        for p in problems:
+            print("  - " + p)
+        print("Показать эти значения пользователю и спросить, исправлять ли.")
+        return 1
+    print("Заголовок согласован в обоих местах.")
+    return 0
+
+
 def main() -> int:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     opts = {}
@@ -47,6 +104,11 @@ def main() -> int:
         if a.startswith("--") and "=" in a:
             k, v = a[2:].split("=", 1)
             opts[k] = v
+    if "--check" in sys.argv[1:]:
+        if len(args) != 1:
+            print(__doc__)
+            return 2
+        return do_check(args[0])
     if len(args) != 2:
         print(__doc__)
         return 2
