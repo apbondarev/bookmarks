@@ -3,7 +3,7 @@ InfoKey: Creator
 InfoValue: PSCRIPT.DRV Version 4.0
 InfoBegin
 InfoKey: Title
-InfoValue: 2002910o6.fm
+InfoValue: Кудрявцев Л. Д. Курс математического анализа. Том 3
 InfoBegin
 InfoKey: Producer
 InfoValue: Acrobat Distiller 3.01 for Windows
