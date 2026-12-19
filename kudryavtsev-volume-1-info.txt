@@ -3,7 +3,7 @@ InfoKey: Creator
 InfoValue: ADOBEPS4.DRV Version 4.10
 InfoBegin
 InfoKey: Title
-InfoValue: 2002890o8.fm
+InfoValue: Кудрявцев Л. Д. Курс математического анализа. Том 1
 InfoBegin
 InfoKey: Producer
 InfoValue: Acrobat Distiller 3.01 for Windows
